@@ -8,7 +8,7 @@ Iniciamos com o preenchimento dos campos obrigatórios da <b>planilha Testador d
 
 
 === Regras para o preenchimento dos campos ===
-<b>Centro</b> - Preenchido com o Acrônimo do Estado maiúsculo.<br/>
+<b>Centro</b> - Preenchido com o Acrônimo do estado, deve ser maiúsculo.<br/>
 <br/>
 <b>Tubo</b> - Preenchido com o Tipo/Momento do Tubo.<br/>
 <br/>
